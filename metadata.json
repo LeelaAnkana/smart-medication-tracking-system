@@ -1,0 +1,5 @@
+{
+  "name": "MedTrack - Smart Medication Tracker",
+  "description": "A modern, responsive medication tracking application with reminders, reports, and secure local authentication.",
+  "requestFramePermissions": []
+}
